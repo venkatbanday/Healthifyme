@@ -1,6 +1,0 @@
-{
-  "name": "HealthifyYou",
-  "description": "AI-powered health and fitness companion with authentication, onboarding wizard, interactive workouts tracking, and custom weekly plans",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
