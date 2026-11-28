@@ -1,0 +1,19 @@
+{
+  "name": "HealthifyMe Wellness Companion",
+  "short_name": "HealthifyMe",
+  "description": "HealthifyMe: personal wellness, workouts, nutrition, hydration and habit tracking.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#101020",
+  "theme_color": "#101020",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
